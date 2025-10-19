@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>张敏钦&曾红雨 婚礼席位</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  
+  <!-- 配置Tailwind自定义颜色和字体 -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#C8A98F',
+            secondary: '#F5F1EA',
+            accent: '#8B6E4E',
+            leader: '#9C6D46', // 负责人标识颜色
+          },
+          fontFamily: {
+            sans: ['Noto Sans SC', 'sans-serif'],
+            serif: ['Noto Serif SC', 'serif'],
+          },
+        },
+      }
+    }
+  </script>
+  
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .bg-pattern {
+        background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23c8a98f' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+      }
+      .table-hover {
+        transition: all 0.3s ease;
+      }
+      .table-hover:hover {
+        transform: scale(1.1);
+        box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+      .leader-badge {
+        @apply ml-2 px-2 py-0.5 text-xs rounded-full bg-leader/15 text-leader font-medium;
+      }
+    }
+  </style>
+  
+  <!-- 引入中文字体 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-secondary bg-pattern min-h-screen font-sans text-gray-800 overflow-x-hidden">
+  <!-- 装饰元素 -->
+  <div class="fixed -top-20 -left-20 w-64 h-64 bg-primary/20 rounded-full blur-3xl -z-10"></div>
+  <div class="fixed -bottom-32 -right-20 w-96 h-96 bg-primary/20 rounded-full blur-3xl -z-10"></div>
+  
+  <!-- 主容器 -->
+  <div class="container mx-auto px-4 py-8 md:py-16 max-w-5xl">
+    <!-- 标题区域 -->
+    <div class="text-center mb-8 md:mb-12">
+      <h1 class="text-[clamp(2rem,5vw,3rem)] font-serif font-bold text-accent mb-2">婚礼席位</h1>
+      <p class="text-[clamp(1.2rem,3vw,1.5rem)] text-primary italic mb-4">Welcome</p>
+      <h2 class="text-[clamp(1.5rem,4vw,2.2rem)] font-serif font-semibold mb-3">张敏钦 & 曾红雨</h2>
+      <div class="flex items-center justify-center space-x-2 text-gray-600">
+        <span class="text-lg">壹拾月</span>
+        <span class="text-lg font-bold">19</span>
+        <span class="text-lg">贰零贰伍年</span>
+      </div>
+    </div>
+    
+    <!-- 席位图容器 -->
+    <div class="bg-white/80 rounded-2xl p-6 md:p-10 shadow-xl backdrop-blur-sm relative overflow-hidden mb-10">
+      <!-- 百合花装饰 -->
+      <div class="absolute -right-4 top-1/4 w-32 h-64 opacity-10">
+        <svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+          <path d="M50,0 C30,40 20,80 20,120 C20,160 40,200 50,200 C60,200 80,160 80,120 C80,80 70,40 50,0 Z" fill="#C8A98F"/>
+          <path d="M50,30 C40,60 35,90 35,120 C35,140 40,160 50,170 C60,160 65,140 65,120 C65,90 60,60 50,30 Z" fill="#F5F1EA"/>
+          <path d="M30,40 C10,60 5,90 10,120 C15,150 30,170 40,180" stroke="#C8A98F" fill="none" stroke-width="2"/>
+          <path d="M70,40 C90,60 95,90 90,120 C85,150 70,170 60,180" stroke="#C8A98F" fill="none" stroke-width="2"/>
+        </svg>
+      </div>
+      
+      <!-- 舞台区域 -->
+      <div class="w-full max-w-md mx-auto h-16 md:h-20 bg-primary rounded-xl flex items-center justify-center mb-10 md:mb-16 relative">
+        <h3 class="text-white text-xl md:text-2xl font-serif font-semibold">舞台</h3>
+        <!-- 舞台下方的分割线 -->
+        <div class="absolute -bottom-4 left-0 right-0 h-1 bg-primary/30"></div>
+      </div>
+      
+      <!-- 桌位网格 -->
+      <div class="grid grid-cols-4 gap-4 md:gap-8 max-w-3xl mx-auto">
+        <!-- 第一行 -->
+        <div class="col-start-1 flex justify-center">
+          <div class="table-seat table-hover w-14 h-14 md:w-20 md:h-20 rounded-full bg-primary/10 border-2 border-primary flex items-center justify-center cursor-pointer" data-table="2">
+            <span class="text-accent font-medium text-lg md:text-xl">2</span>
+          </div>
+        </div>
+        <div class="col-start-2 flex justify-center">
+          <div class="table-seat table-hover w-14 h-14 md:w-20 md:h-20 rounded-full bg-primary/20 border-2 border-primary flex items-center justify-center cursor-pointer" data-table="主">
+            <span class="text-accent font-medium text-lg md:text-xl">主</span>
+          </div>
+        </div>
+        <div class="col-start-3 flex justify-center">
+          <div class="table-seat table-hover w-14 h-14 md:w-20 md:h-20 rounded-full bg-primary/10 border-2 border-primary flex items-center justify-center cursor-pointer" data-table="1">
+            <span class="text-accent font-medium text-lg md:text-xl">1</span>
+          </div>
+        </div>
+        <div class="col-start-4 flex justify-center">
+          <div class="table-seat table-hover w-14 h-14 md:w-20 md:h-20 rounded-full bg-primary/10 border-2 border-primary flex items-center justify-center cursor-pointer" data-table="10">
+            <span class="text-accent font-medium text-lg md:text-xl">10</span>
+          </div>
+        </div>
+        
+        <!-- 第二行 -->
+        <div class="col-start-1 flex justify-center">
+          <div class="table-seat table-hover w-14 h-14 md:w-20 md:h-20 rounded-full bg-primary/10 border-2 border-primary flex items-center justify-center cursor-pointer" data-table="5">
+            <span class="text-accent font-medium text-lg md:text-xl">5</span>
+          </div>
+        </div>
+        <div class="col-start-2 flex justify-center">
+          <div class="table-seat table-hover w-14 h-14 md:w-20 md:h-20 rounded-full bg-primary/10 border-2 border-primary flex items-center justify-center cursor-pointer" data-table="3">
+            <span class="text-accent font-medium text-lg md:text-xl">3</span>
+          </div>
+        </div>
+        <div class="col-start-3 flex justify-center">
+          <div class="table-seat table-hover w-14 h-14 md:w-20 md:h-20 rounded-full bg-primary/10 border-2 border-primary flex items-center justify-center cursor-pointer" data-table="6">
+            <span class="text-accent font-medium text-lg md:text-xl">6</span>
+          </div>
+        </div>
+        <div class="col-start-4 flex justify-center">
+          <div class="table-seat table-hover w-14 h-14 md:w-20 md:h-20 rounded-full bg-primary/10 border-2 border-primary flex items-center justify-center cursor-pointer" data-table="11">
+            <span class="text-accent font-medium text-lg md:text-xl">11</span>
+          </div>
+        </div>
+        
+        <!-- 第三行 -->
+        <div class="col-start-1 flex justify-center">
+          <div class="table-seat table-hover w-14 h-14 md:w-20 md:h-20 rounded-full bg-primary/10 border-2 border-primary flex items-center justify-center cursor-pointer" data-table="8">
+            <span class="text-accent font-medium text-lg md:text-xl">8</span>
+          </div>
+        </div>
+        <div class="col-start-2 flex justify-center">
+          <!-- 空白位置 -->
+          <div class="w-14 h-14 md:w-20 md:h-20"></div>
+        </div>
+        <div class="col-start-3 flex justify-center">
+          <div class="table-seat table-hover w-14 h-14 md:w-20 md:h-20 rounded-full bg-primary/10 border-2 border-primary flex items-center justify-center cursor-pointer" data-table="9">
+            <span class="text-accent font-medium text-lg md:text-xl">9</span>
+          </div>
+        </div>
+        <div class="col-start-4 flex justify-center">
+          <div class="table-seat table-hover w-14 h-14 md:w-20 md:h-20 rounded-full bg-primary/10 border-2 border-primary flex items-center justify-center cursor-pointer" data-table="12">
+            <span class="text-accent font-medium text-lg md:text-xl">12</span>
+          </div>
+        </div>
+        
+        <!-- 第四行 -->
+        <div class="col-start-1 flex justify-center">
+          <div class="table-seat table-hover w-14 h-14 md:w-20 md:h-20 rounded-full bg-primary/10 border-2 border-primary flex items-center justify-center cursor-pointer" data-table="19">
+            <span class="text-accent font-medium text-lg md:text-xl">19</span>
+          </div>
+        </div>
+        <div class="col-start-2 flex justify-center">
+          <div class="table-seat table-hover w-14 h-14 md:w-20 md:h-20 rounded-full bg-primary/10 border-2 border-primary flex items-center justify-center cursor-pointer" data-table="18">
+            <span class="text-accent font-medium text-lg md:text-xl">18</span>
+          </div>
+        </div>
+        <div class="col-start-3 flex justify-center">
+          <div class="table-seat table-hover w-14 h-14 md:w-20 md:h-20 rounded-full bg-primary/10 border-2 border-primary flex items-center justify-center cursor-pointer" data-table="16">
+            <span class="text-accent font-medium text-lg md:text-xl">16</span>
+          </div>
+        </div>
+        <div class="col-start-4 flex justify-center">
+          <div class="table-seat table-hover w-14 h-14 md:w-20 md:h-20 rounded-full bg-primary/10 border-2 border-primary flex items-center justify-center cursor-pointer" data-table="13">
+            <span class="text-accent font-medium text-lg md:text-xl">13</span>
+          </div>
+        </div>
+        
+        <!-- 第五行 -->
+        <div class="col-start-1 flex justify-center">
+          <div class="table-seat table-hover w-14 h-14 md:w-20 md:h-20 rounded-full bg-primary/10 border-2 border-primary flex items-center justify-center cursor-pointer" data-table="21">
+            <span class="text-accent font-medium text-lg md:text-xl">21</span>
+          </div>
+        </div>
+        <div class="col-start-2 flex justify-center">
+          <div class="table-seat table-hover w-14 h-14 md:w-20 md:h-20 rounded-full bg-primary/10 border-2 border-primary flex items-center justify-center cursor-pointer" data-table="20">
+            <span class="text-accent font-medium text-lg md:text-xl">20</span>
+          </div>
+        </div>
+        <div class="col-start-3 flex justify-center">
+          <!-- 空白位置 -->
+          <div class="w-14 h-14 md:w-20 md:h-20"></div>
+        </div>
+        <div class="col-start-4 flex justify-center">
+          <div class="table-seat table-hover w-14 h-14 md:w-20 md:h-20 rounded-full bg-primary/10 border-2 border-primary flex items-center justify-center cursor-pointer" data-table="15">
+            <span class="text-accent font-medium text-lg md:text-xl">15</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- 说明文字 -->
+    <div class="text-center text-gray-600 text-sm md:text-base">
+      <p>点击桌位号查看宾客名单 | 祝您参加愉快</p>
+    </div>
+  </div>
+  
+  <!-- 宾客名单模态框 -->
+  <div id="guestModal" class="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-50 hidden opacity-0 transition-opacity duration-300">
+    <div class="bg-white rounded-2xl max-w-md w-full mx-4 overflow-hidden transform transition-transform duration-300 scale-95">
+      <div class="bg-primary p-4 flex justify-between items-center">
+        <h3 class="text-white text-xl font-serif font-semibold" id="modalTitle">桌位 1 宾客名单</h3>
+        <button id="closeModal" class="text-white text-2xl hover:text-gray-200 transition-colors">
+          <i class="fa fa-times"></i>
+        </button>
+      </div>
+      <div class="p-6 max-h-[70vh] overflow-y-auto">
+        <div class="mb-4 text-right text-sm text-gray-500" id="guestCount"></div>
+        <ul id="guestList" class="space-y-3">
+          <!-- 宾客名单将通过JS动态填充 -->
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 宾客名单数据
+    const guestData = {
+      '主': {
+        count: 12,
+        guests: ['男方父母', '女方父母', '张敏杰', '张佩娜', '张敏娜', '奶奶', '新郎', '新娘', '博轩', '张怡凡']
+      },
+      '1': {
+        count: 10,
+        guests: ['二舅', '小舅', '小明（大舅女婿）', '为舅', '学祥', '吴任水', '姑母（潮安）', '雪红（姑母）', '二舅妈', '永福']
+      },
+      '2': {
+        count: 10,
+        guests: ['亲家 7 人', '愈爱', '细妗（小舅妈）', '舜钿（二婶）']
+      },
+      '3': {
+        count: 10,
+        guests: ['姐（大姨）', '志南（创庭男孩子）', '凤燕 3 人', '创新 2 人', '为妗', '妙卿（二姑）', '少燕（小婶）']
+      },
+      '5': {
+        count: 10,
+        guests: ['才进 2 人', '将校', '德才', '碧荆 2 人', '碧娟', '宝娟 2 人', '保华']
+      },
+      '6': {
+        count: 10,
+        guests: ['雪芳', '少龙 2 人', '雪英 2 人', '文友', '桌高', '杨文', '景孝', '俊发']
+      },
+      '8': {
+        count: 10,
+        guests: ['秋雪 5 人', '姐夫（大姑丈）', '创庭 4 人']
+      },
+      '9': {
+        count: 10,
+        guests: ['谢惠标', '陈建华', '李玉桐', '晓东', '李志旭', '胡连顺', '陈旭升', '谢少池', '爱忠', '耀华']
+      },
+      '10': {
+        count: 10,
+        guests: ['王贵彬', '翁恩鸿', '陈银城', '陈文杰', '陈泽坚', '爱香（三婶）', '如娜', '宝娟孩子 2 人', '彬胜']
+      },
+      '11': {
+        count: 10,
+        guests: ['郭晓彬 4 人', '韦尾', '张辉', '牛弟', '宇林', '老王', '保先']
+      },
+      '12': {
+        count: 10,
+        guests: ['杀牛弟 2 人', '黄凯', '彬锐', '海宝', '郑同兴', '益兴', '子豪 2 人', '广喜']
+      },
+      '13': {
+        count: 10,
+        guests: ['素蝶', '浙江 2 人', '静明 2 人', '佩丹 2 人', '毅豪', '敏浩', '心宇']
+      },
+      '15': {
+        count: 10,
+        guests: ['林振严 2 人', '伟斌 2 人', '楷', '喜先', '芬', '也好', '万胜', '泽华']
+      },
+      '16': {
+        count: 10,
+        guests: ['孙树高', '孙建林', '孙建鸿', '孙树高其他亲人 6 人', '宝仕']
+      },
+      '18': {
+        count: 11,
+        guests: ['新郎朋友']
+      },
+      '19': {
+        count: 10,
+        guests: ['新郎朋友']
+      },
+      '20': {
+        count: 0,
+        guests: []
+      },
+      '21': {
+        count: 0,
+        guests: []
+      }
+    };
+    
+    // 获取DOM元素
+    const modal = document.getElementById('guestModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const guestList = document.getElementById('guestList');
+    const guestCount = document.getElementById('guestCount');
+    const closeModal = document.getElementById('closeModal');
+    const tableSeats = document.querySelectorAll('.table-seat');
+    
+    // 打开模态框函数
+    function openModal(tableNumber) {
+      // 设置标题
+      modalTitle.textContent = `桌位 ${tableNumber} 宾客名单`;
+      
+      // 获取该桌的宾客数据
+      const tableData = guestData[tableNumber] || { count: 0, guests: [] };
+      
+      // 显示人数统计
+      guestCount.textContent = `总人数：${tableData.count}人`;
+      
+      // 清空并填充宾客列表
+      guestList.innerHTML = '';
+      const guests = tableData.guests;
+      const isMainTable = tableNumber === '主'; // 判断是否为主桌
+      
+      if (guests.length > 0) {
+        guests.forEach((guest, index) => {
+          const li = document.createElement('li');
+          // 判断是否为最后一位且不是主桌
+          const isLastGuest = index === guests.length - 1 && !isMainTable;
+          
+          li.className = `flex items-center p-2 border-b border-gray-100 last:border-0 ${isLastGuest ? 'bg-leader/5' : ''}`;
+          
+          // 最后一位宾客添加负责人标识
+          const leaderBadge = isLastGuest ? '<span class="leader-badge">负责人</span>' : '';
+          
+          // 序号圆圈样式（最后一位不同）
+          const circleClass = isLastGuest ? 'bg-leader/20 text-leader' : 'bg-primary/20 text-primary';
+          
+          li.innerHTML = `
+            <span class="w-6 h-6 rounded-full ${circleClass} flex items-center justify-center mr-3 text-sm">${index + 1}</span>
+            <span class="text-gray-700 flex items-center">${guest}${leaderBadge}</span>
+          `;
+          guestList.appendChild(li);
+        });
+      } else {
+        const li = document.createElement('li');
+        li.className = 'text-center text-gray-500 py-4';
+        li.textContent = '暂无宾客信息';
+        guestList.appendChild(li);
+      }
+      
+      // 显示模态框并添加动画
+      modal.classList.remove('hidden');
+      // 触发重排后添加动画类
+      setTimeout(() => {
+        modal.classList.add('opacity-100');
+        modal.querySelector('div').classList.remove('scale-95');
+        modal.querySelector('div').classList.add('scale-100');
+      }, 10);
+      
+      // 阻止页面滚动
+      document.body.style.overflow = 'hidden';
+    }
+    
+    // 关闭模态框函数
+    function closeModalFunc() {
+      // 移除动画类
+      modal.classList.remove('opacity-100');
+      modal.querySelector('div').classList.remove('scale-100');
+      modal.querySelector('div').classList.add('scale-95');
+      
+      // 完全隐藏模态框
+      setTimeout(() => {
+        modal.classList.add('hidden');
+        // 恢复页面滚动
+        document.body.style.overflow = '';
+      }, 300);
+    }
+    
+    // 为每个桌位添加点击事件
+    tableSeats.forEach(seat => {
+      seat.addEventListener('click', () => {
+        const tableNumber = seat.getAttribute('data-table');
+        openModal(tableNumber);
+      });
+    });
+    
+    // 关闭模态框事件
+    closeModal.addEventListener('click', closeModalFunc);
+    
+    // 点击模态框外部关闭
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        closeModalFunc();
+      }
+    });
+    
+    // 按ESC键关闭模态框
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+        closeModalFunc();
+      }
+    });
+  </script>
+</body>
+</html>
